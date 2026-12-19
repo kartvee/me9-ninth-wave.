@@ -7236,7 +7236,7 @@
     "image_attribution": "Piratenpartij - voor een vrije informatiesamenleving - Europarlement verkiezingen 2019  (Piratenpartij.nl)."
   },
   "73833c41b990c1d6": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
   },
   "7e8d248522b270ff": {
     "checked_at": "2026-11-16T03:09:23.195773+00:00",
@@ -7294,7 +7294,7 @@
     "image_attribution": "Own work"
   },
   "12be102c6ed6da74": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
   },
   "e65fd2f5606b609a": {
     "checked_at": "2026-11-16T03:09:23.195773+00:00",
@@ -7341,7 +7341,7 @@
     "image_attribution": "Piratenpartij - voor een vrije informatiesamenleving - Europarlement verkiezingen 2019  (Piratenpartij.nl)."
   },
   "679ec26417ca28ce": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
   },
   "8e5b3a923824b497": {
     "checked_at": "2026-11-16T11:02:10.993798+00:00"
@@ -18779,61 +18779,181 @@
     "checked_at": "2026-12-16T07:32:36.916369+00:00"
   },
   "b53eb214fc61239f": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
   },
   "5054ad5bd9072b7c": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/17._Khalid_Chaudry_%28Piratenpartij%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:17._Khalid_Chaudry_(Piratenpartij).png",
+    "image_credit": "Piratenpartij Nederland.",
+    "image_creator_url": "",
+    "image_license": "CC0",
+    "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "image_attribution": "Piratenpartij - voor een vrije informatiesamenleving - Europarlement verkiezingen 2019  (Piratenpartij.nl)."
   },
   "178b545c96208b95": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/17._Khalid_Chaudry_%28Piratenpartij%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:17._Khalid_Chaudry_(Piratenpartij).png",
+    "image_credit": "Piratenpartij Nederland.",
+    "image_creator_url": "",
+    "image_license": "CC0",
+    "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "image_attribution": "Piratenpartij - voor een vrije informatiesamenleving - Europarlement verkiezingen 2019  (Piratenpartij.nl)."
   },
   "3871e66f690875ec": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Brock_Bierman_and_Archil_Talakvadze_at_USAID_-_2020.jpg/1280px-Brock_Bierman_and_Archil_Talakvadze_at_USAID_-_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Brock_Bierman_and_Archil_Talakvadze_at_USAID_-_2020.jpg",
+    "image_credit": "Office of USAID Europe Assistant Admin",
+    "image_creator_url": "",
+    "image_license": "Public domain",
+    "image_license_url": "",
+    "image_attribution": "https://twitter.com/BBiermanUSAID/status/1225813678181748740"
   },
   "16899a244c8e6f66": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/17._Khalid_Chaudry_%28Piratenpartij%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:17._Khalid_Chaudry_(Piratenpartij).png",
+    "image_credit": "Piratenpartij Nederland.",
+    "image_creator_url": "",
+    "image_license": "CC0",
+    "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "image_attribution": "Piratenpartij - voor een vrije informatiesamenleving - Europarlement verkiezingen 2019  (Piratenpartij.nl)."
   },
   "d6a90de4814b3303": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Kov%C3%A1cs_Istv%C3%A1n_-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Kov%C3%A1cs_Istv%C3%A1n_-.jpg",
+    "image_credit": "Elekes Andor",
+    "image_creator_url": "",
+    "image_license": "CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "image_attribution": "Own work"
   },
   "e6937a0287da68e0": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/17._Khalid_Chaudry_%28Piratenpartij%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:17._Khalid_Chaudry_(Piratenpartij).png",
+    "image_credit": "Piratenpartij Nederland.",
+    "image_creator_url": "",
+    "image_license": "CC0",
+    "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "image_attribution": "Piratenpartij - voor een vrije informatiesamenleving - Europarlement verkiezingen 2019  (Piratenpartij.nl)."
   },
   "f0a25f90be266654": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/17._Khalid_Chaudry_%28Piratenpartij%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:17._Khalid_Chaudry_(Piratenpartij).png",
+    "image_credit": "Piratenpartij Nederland.",
+    "image_creator_url": "",
+    "image_license": "CC0",
+    "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "image_attribution": "Piratenpartij - voor een vrije informatiesamenleving - Europarlement verkiezingen 2019  (Piratenpartij.nl)."
   },
   "b4f19f60e63bb1ad": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/17._Khalid_Chaudry_%28Piratenpartij%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:17._Khalid_Chaudry_(Piratenpartij).png",
+    "image_credit": "Piratenpartij Nederland.",
+    "image_creator_url": "",
+    "image_license": "CC0",
+    "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "image_attribution": "Piratenpartij - voor een vrije informatiesamenleving - Europarlement verkiezingen 2019  (Piratenpartij.nl)."
   },
   "39195a8cb87355db": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2025-12-22_Syeda_Rizwana_Hasan_and_Mustafa_Sarwar_Farooki_at_journalist_briefing_for_Voter%27s_Vehicle_campaign%2C_Jatiya_Sangsad%2C_Dhaka.jpg/1280px-2025-12-22_Syeda_Rizwana_Hasan_and_Mustafa_Sarwar_Farooki_at_journalist_briefing_for_Voter%27s_Vehicle_campaign%2C_Jatiya_Sangsad%2C_Dhaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:2025-12-22_Syeda_Rizwana_Hasan_and_Mustafa_Sarwar_Farooki_at_journalist_briefing_for_Voter%27s_Vehicle_campaign,_Jatiya_Sangsad,_Dhaka.jpg",
+    "image_credit": "Press Information Department",
+    "image_creator_url": "",
+    "image_license": "Public domain",
+    "image_license_url": "",
+    "image_attribution": "pressinform.gov.bd  ( archive )"
   },
   "25e09fd2590abe24": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
   },
   "c13838e641e90a2b": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Kov%C3%A1cs_Istv%C3%A1n_-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Kov%C3%A1cs_Istv%C3%A1n_-.jpg",
+    "image_credit": "Elekes Andor",
+    "image_creator_url": "",
+    "image_license": "CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "image_attribution": "Own work"
   },
   "079fb678161c369f": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/17._Khalid_Chaudry_%28Piratenpartij%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:17._Khalid_Chaudry_(Piratenpartij).png",
+    "image_credit": "Piratenpartij Nederland.",
+    "image_creator_url": "",
+    "image_license": "CC0",
+    "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "image_attribution": "Piratenpartij - voor een vrije informatiesamenleving - Europarlement verkiezingen 2019  (Piratenpartij.nl)."
   },
   "382e5569cd312eb7": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
   },
   "8e3213d90414f768": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/17._Khalid_Chaudry_%28Piratenpartij%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:17._Khalid_Chaudry_(Piratenpartij).png",
+    "image_credit": "Piratenpartij Nederland.",
+    "image_creator_url": "",
+    "image_license": "CC0",
+    "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "image_attribution": "Piratenpartij - voor een vrije informatiesamenleving - Europarlement verkiezingen 2019  (Piratenpartij.nl)."
   },
   "2ba83b939038aab6": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/17._Khalid_Chaudry_%28Piratenpartij%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:17._Khalid_Chaudry_(Piratenpartij).png",
+    "image_credit": "Piratenpartij Nederland.",
+    "image_creator_url": "",
+    "image_license": "CC0",
+    "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "image_attribution": "Piratenpartij - voor een vrije informatiesamenleving - Europarlement verkiezingen 2019  (Piratenpartij.nl)."
   },
   "21d252216b8fce23": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
   },
   "7b9264492b2ec5d3": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Kov%C3%A1cs_Istv%C3%A1n_-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Kov%C3%A1cs_Istv%C3%A1n_-.jpg",
+    "image_credit": "Elekes Andor",
+    "image_creator_url": "",
+    "image_license": "CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "image_attribution": "Own work"
   },
   "c9ac1d1a63fc34b9": {
-    "checked_at": "2026-12-16T07:32:36.916369+00:00"
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/17._Khalid_Chaudry_%28Piratenpartij%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:17._Khalid_Chaudry_(Piratenpartij).png",
+    "image_credit": "Piratenpartij Nederland.",
+    "image_creator_url": "",
+    "image_license": "CC0",
+    "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "image_attribution": "Piratenpartij - voor een vrije informatiesamenleving - Europarlement verkiezingen 2019  (Piratenpartij.nl)."
   },
   "977fa2768afd720d": {
     "checked_at": "2026-12-16T18:16:00.516293+00:00"
@@ -20369,5 +20489,71 @@
   },
   "8c8b2524f7e4cf34": {
     "checked_at": "2026-12-19T01:18:30.511674+00:00"
+  },
+  "da35487303502698": {
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
+  },
+  "ccdf914ef6cfb103": {
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
+  },
+  "f9c7d64aba17460d": {
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/17._Khalid_Chaudry_%28Piratenpartij%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:17._Khalid_Chaudry_(Piratenpartij).png",
+    "image_credit": "Piratenpartij Nederland.",
+    "image_creator_url": "",
+    "image_license": "CC0",
+    "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "image_attribution": "Piratenpartij - voor een vrije informatiesamenleving - Europarlement verkiezingen 2019  (Piratenpartij.nl)."
+  },
+  "71f788bc9519ce8e": {
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/17._Khalid_Chaudry_%28Piratenpartij%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:17._Khalid_Chaudry_(Piratenpartij).png",
+    "image_credit": "Piratenpartij Nederland.",
+    "image_creator_url": "",
+    "image_license": "CC0",
+    "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "image_attribution": "Piratenpartij - voor een vrije informatiesamenleving - Europarlement verkiezingen 2019  (Piratenpartij.nl)."
+  },
+  "4fc82b26aecb47d2": {
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
+  },
+  "396f804443825586": {
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
+  },
+  "3e769e18a70fbfa7": {
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
+  },
+  "be4b2f45069c180e": {
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
+  },
+  "a2b23e3472a5d6ba": {
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
+  },
+  "6183141ad84bd5ae": {
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
+  },
+  "1c7b62281d856c78": {
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
+  },
+  "b236f325c01f7339": {
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
+  },
+  "ac9d073f794b0871": {
+    "checked_at": "2026-12-19T06:32:48.562166+00:00"
+  },
+  "b795283a8c9a3307": {
+    "checked_at": "2026-12-19T06:32:48.562166+00:00",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Kov%C3%A1cs_Istv%C3%A1n_-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_source": "Wikimedia Commons",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Kov%C3%A1cs_Istv%C3%A1n_-.jpg",
+    "image_credit": "Elekes Andor",
+    "image_creator_url": "",
+    "image_license": "CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "image_attribution": "Own work"
   }
 }
